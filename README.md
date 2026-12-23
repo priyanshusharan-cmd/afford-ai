@@ -22,6 +22,7 @@ AffordAI is a financial decision agent that answers one question with a guarante
 <a href="#-how-it-works"><b>How it works</b></a> ·
 <a href="#-decision-logic"><b>Decision logic</b></a> ·
 <a href="#-results"><b>Results</b></a> ·
+<a href="docs/USER_MANUAL.md"><b>User manual</b></a> ·
 <a href="#-quickstart"><b>Quickstart</b></a> ·
 <a href="#-output-schema"><b>Output</b></a>
 </p>
@@ -203,6 +204,18 @@ request_27,6670.0,affordable_now,full_payment,2026-07-05:6670,2026-07-05,none,Pa
 - **No secrets in code.** Keys come from the environment only.
 
 <br/>
+
+## 📚 Documentation
+
+| | |
+|---|---|
+| [**User manual**](docs/USER_MANUAL.md) | Install, read the answers, try your own numbers |
+| [**Problem statement**](problem_statement.md) | The original challenge |
+| [**Privacy policy**](docs/PRIVACY_POLICY.md) | What is stored, where it goes and how to delete it |
+| [**Terms and conditions**](docs/TERMS_AND_CONDITIONS.md) | The rules, in plain words |
+
+> [!IMPORTANT]
+> AffordAI is a hackathon project on sample data. It isn't financial advice.
 
 ## 🗂️ Project structure
 
